@@ -1,0 +1,7 @@
+{
+  "name": "Best Deal AI",
+  "description": "An AI-powered price comparison engine that finds the lowest prices across major online retailers for multiple items simultaneously.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

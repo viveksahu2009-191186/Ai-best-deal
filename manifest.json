@@ -1,0 +1,18 @@
+
+{
+  "name": "Best Deal AI",
+  "short_name": "Best Deal",
+  "description": "Lowest Price Finder for Raipur",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f97316",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3737/3737372.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
